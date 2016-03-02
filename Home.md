@@ -102,8 +102,8 @@ CLASS DIAGRAM:
 
 ![](https://github.com/deepakjangid123/Flight-Ticket-Booking/blob/master/Requirement%20phase/Class_Diagram.jpg)
 
-User: It gets the username and password as the credentials of login and goes to customer class with the verifyLogin for authentication. If it is the case of register function, it will get more information of the customer which is necessary to be there in the customer class and it will be stored in the database.
-
+User: It gets the username and password as the credentials of login and goes to customer class with the verifyLogin for authentication. If it is the case of register function, it will get more information of the customer which is necessary to be there in the customer class and it will be stored in the database. This is associated with the customer site and admin site login.
+Customers: This contains the details of customers and their privileged role whether it admin or customer. According to this role, users are provided the features that is intended. The basic variables of this class are name, username, password, address, contact no., age, card and their role. It can have login, search flight, view schedule, book flight, cancel booking, make payment,logout etc.
 
 STATE DIAGRAM:
 
