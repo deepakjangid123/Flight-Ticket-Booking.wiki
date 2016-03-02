@@ -189,7 +189,7 @@ class register:		(admin register is similar to this)
 class searchFlight:
 
 	if(details are true && flightStatus is vacant)
-		get flight schedules which mateches with parameters provided by user from flightinfo();
+		get flight schedules which matches with parameters provided by user from flightinfo();
 	else 
 		return false;
 
