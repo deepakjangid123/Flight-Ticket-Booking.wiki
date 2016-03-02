@@ -25,19 +25,16 @@ Indian Institute of Information Technology Guwahati
 
 
 INTRODUCTION
-	Flight Booking System is an application software for booking flight ticket supporting direct contact with the customers. 
-It is eventually evolved into Computer Reservation System (CRS).
-	
-	The document contains the list of requirements for the project. It will help in analysing the whole structure of the project. 
-It also aims for people to understand the details of the application visually. This is the phase – I report documentation.
+	Flight Booking System is an application software for booking flight ticket supporting direct contact with the customers. It is eventually evolved into Computer Reservation System (CRS).The document contains the list of requirements for the project. It will help in analyzing the whole structure of the project. It also aims for people to understand the details of the application visually. This is the phase – I report documentation.
 
 REFERENCES:
 •	https://en.wikipedia.org/wiki/Airline_reservations_system
 •	http://people.cis.ksu.edu/~kaavya/MSE%20PROJECTPAGE.htm
-•	ArgoUML for use case diagram
+•       ArgoUML for use case diagram
 
 PRODUCT DESCRIPTION
 	Features:
+
 		Client Site:
 			-home page
 			-sign in and Sign up
@@ -58,21 +55,19 @@ PRODUCT DESCRIPTION
 			-booking instructions
 			-complain/contact the company.
 
+![](https://github.com/deepakjangid123/Flight-Ticket-Booking/blob/master/Requirement%20phase/useCase_Customer.jpg)
 Home Page: Like all the other flight booking websites available online, the user can access the user home page of 
 the Flight Booking System website, after he logs into the system. Here, he can search for flights 
 (schedules, fare, source/destination etc.).
 
 Login and Register: The Flight Booking System also comes with the customer registration details page, where the customer 
-can enter his details and register. He can also create a 'username' and 'password'. Moreover, he will also be able to modify 
-his details later on.
+can enter his details and register. He can also create a 'username' and 'password'. Moreover, he will also be able to modify his details later on.
 
 Search Flights: The customer can also search for the flights available and can find the best flight according to his schedule.
 
-Ticket Booking: The customer can reserve his place on the flight by purchasing a ticket. To book a ticket he has to make payment 
-via credit/debit card by providing his credentials.
+Ticket Booking: The customer can reserve his place on the flight by purchasing a ticket. To book a ticket he has to make payment via credit/debit card by providing his credentials.
 
-Booking Instructions: The website also provides instructions to the customers on how to book flight tickets along with the different 
-packages. This system provides some of the best offers at the present time.
+Booking Instructions: The website also provides instructions to the customers on how to book flight tickets along with the different packages. This system provides some of the best offers at the present time.
 
 Cancel Ticket: If user is no more interested, then this particular system also allows customer to cancel his ticket which was booked before.
 
@@ -100,8 +95,25 @@ confirmation of the ticket (confirm/pending etc.)
 
 CLASS DIAGRAM:
 
-	
+![](https://github.com/deepakjangid123/Flight-Ticket-Booking/blob/master/Requirement%20phase/Class_Diagram.jpg)
 
+User: It gets the username and password as the credentials of login and goes to customer class with the verifyLogin for authentication. If it is the case of register function, it will get more information of the customer which is necessary to be there in the customer class and it will be stored in the database.
+
+
+STATE DIAGRAM:
+
+![](https://github.com/deepakjangid123/Flight-Ticket-Booking/blob/master/Requirement%20phase/state_diagram.png)
+
+DATA FLOW DIAGRAM:
+    Level 0:
+![](https://github.com/deepakjangid123/Flight-Ticket-Booking/blob/master/Requirement%20phase/DFD_level0.png)
+
+    Level 1:
+![](https://github.com/deepakjangid123/Flight-Ticket-Booking/blob/master/Requirement%20phase/DFD_level1.png)
+
+ACTIVITY DIAGRAM:
+![](https://github.com/deepakjangid123/Flight-Ticket-Booking/blob/master/Requirement%20phase/Activity_Diagram.png)
+	
 
 
 
