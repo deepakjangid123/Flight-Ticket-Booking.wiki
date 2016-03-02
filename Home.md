@@ -83,7 +83,7 @@ Cancel Ticket: If user is no more interested, then this particular system also a
 			-cancel/modify reservation
 			-email/SMS confirmation.
 
-![](F:\Semester-wise\6th Semester-2016\Software Engineering Project\Flight-Ticket-Booking\Requirement phase\useCase_Admin.jpg)
+![](https://github.com/deepakjangid123/Flight-Ticket-Booking/blob/master/Requirement%20phase/useCase_Admin.jpg)
 Login: It is same as customer login but at admin level. Admins are privileged to modify (add/delete/change) customer’s info, flight info etc. 
 They are the actual stakeholders of the product.
 
