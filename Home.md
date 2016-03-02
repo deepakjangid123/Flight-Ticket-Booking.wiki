@@ -106,6 +106,14 @@ User: It gets the username and password as the credentials of login and goes to 
 
 Customers: This contains the details of customers and their privileged role whether it admin or customer. According to this role, users are provided the features that is intended. The basic variables of this class are name, username, password, address, contact no., age, card and their role. It can have login, search flight, view schedule, book flight, cancel booking, make payment,logout etc.
 
+Admin: This contains the the privileged functions of the role admin i.e. add/delete/modify of customer's details or flight information etc.
+
+Flight: It contains Flight Id, its source and destination, date and time of the schedule flight, and ticket price.
+
+Ticket: It has booking Id as variable and payment of ticket, cancel ticket as its functions.
+
+Payment: It has attribute amount. Here payment is done through credit card.
+
 STATE DIAGRAM:
 
 ![](https://github.com/deepakjangid123/Flight-Ticket-Booking/blob/master/Requirement%20phase/state_diagram.png)
